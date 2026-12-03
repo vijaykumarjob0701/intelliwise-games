@@ -6,16 +6,11 @@
   function theme() { document.documentElement.dataset.theme = dark.matches ? "dark" : "light"; }
   theme(); dark.addEventListener("change", theme);
 
-  var MARK = '<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><path d="M14.8 10.8 8.6 16l6.2 5.2"/><path d="M18.6 10.8 13.8 21.2"/><path d="M19.4 10.8 23.6 16l-4.2 5.2"/></g></svg>';
   IW.esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
 
   function chrome() {
     var b = document.body;
-    var h = document.createElement("header"); h.className = "top";
-    h.innerHTML = '<div class="wrap bar"><a class="brand" href="/">' + MARK + 'Games <small>· The Intelliwise</small></a>' +
-      '<nav class="mini" aria-label="Main"><a href="/">All games</a><a href="/labs/">Labs</a><a href="/pro/">Pro</a>' +
-      '<a class="far" href="https://theintelliwise.com/">Home</a></nav></div>';
-    b.insertBefore(h, b.firstChild);
+    if (b.querySelector("footer.foot")) return;
     var f = document.createElement("footer"); f.className = "foot";
     f.innerHTML = '<div class="wrap"><div><a href="https://theintelliwise.com/">The Intelliwise</a><a href="https://blogs.theintelliwise.com/">Blogs</a>' +
       '<a href="https://ai-skills.theintelliwise.com/">AI Skills</a><a href="https://explorer.theintelliwise.com/">Explorer</a><a href="https://courses.theintelliwise.com/">Courses</a></div>' +
