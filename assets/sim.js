@@ -1689,7 +1689,8 @@ export function mountSim(host, scene, { compact = false, onStep = null } = {}) {
       c.setAttribute("aria-selected", i === cur ? "true" : "false");
       c.querySelector(".fill").style.animation = "none";
     });
-    root.querySelector(`.sim-chip[data-go="${cur}"]`)?.scrollIntoView?.({ block: "nearest", inline: "nearest", behavior: "smooth" });
+    { const chip = root.querySelector(`.sim-chip[data-go="${cur}"]`), bar = chip && chip.parentElement; // scroll the chip row only, never the page
+      if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: chip.offsetLeft - bar.offsetLeft - bar.clientWidth / 2 + chip.offsetWidth / 2, behavior: "smooth" }); }
     root.querySelector(".sim-prev, [data-sim=prev]").disabled = cur <= 0;
     root.querySelector("[data-sim=next]").disabled = cur >= N - 1;
     if (!playing) root.querySelector(".sim-play .lbl").textContent = cur >= N - 1 ? "↻ Replay" : "▶ Play";
