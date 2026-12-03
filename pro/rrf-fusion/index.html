@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hybrid search fusion board | Intelliwise Games (preview)</title>
+  <meta name="description" content="Merge keyword and vector results with Reciprocal Rank Fusion. Move documents around, change k, and see who wins.">
+  <link rel="canonical" href="https://games.theintelliwise.com/pro/rrf-fusion/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Hybrid search fusion board | Intelliwise Games (preview)">
+  <meta property="og:description" content="Merge keyword and vector results with Reciprocal Rank Fusion. Move documents around, change k, and see who wins.">
+  <!-- Google Analytics 4: same property as blogs.theintelliwise.com -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-57ZMP2XQLQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-57ZMP2XQLQ', { content_group: 'games' });
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/sim.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body data-slug="rrf-fusion" data-tier="pro-preview">
+<main class="wrap">
+<div class="game-head"><span class="eyebrow">Search</span><h1>Hybrid search fusion board</h1><p class="lead">Merge keyword and vector results with Reciprocal Rank Fusion. Move documents around, change k, and see who wins.</p><div class="meta"><span class="badge pro">Pro</span><span>8 min</span><span>·</span><span>8 rounds + fusion board + walk-through</span></div></div>
+<p class="feedback">Free preview: you can play round 1. The rest is part of Pro.</p>
+<section class="block"><div class="panel"><div class="step-head"><span class="n">✓</span><h3>Rounds</h3></div><div id="quiz"></div></div></section>
+<script>document.addEventListener("DOMContentLoaded",function(){IW.challenge(document.getElementById("quiz"),[{"q": "Why not simply average BM25 and cosine scores?", "code": null, "choices": [["They are on different scales, so one dominates", true], ["Averaging is too slow", false], ["Cosine can be negative so it breaks", false]], "why": "BM25 is unbounded, cosine sits in [-1, 1]. RRF uses only the ranks, so the scale problem disappears."}],{"slug": "rrf-fusion", "locked": {"title": "Hybrid search fusion board", "points": ["Fusion board: edit two ranked lists, tune k and weights", "8 scored rounds on when keyword or vector search wins", "Animated RRF and reranking walk-throughs"], "total": 8}});document.querySelectorAll(".sim-host").forEach(function(h){IW.mountSim(h,h.dataset.sim);});});</script>
+</main>
+</body>
+</html>

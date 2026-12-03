@@ -1,0 +1,109 @@
+{
+  "updated": "2026-12-03",
+  "games": [
+    {
+      "slug": "softmax",
+      "title": "Softmax and temperature",
+      "track": "LLMs",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/softmax/",
+      "minutes": 5,
+      "summary": "Drag raw word scores, turn the temperature dial, and roll the dice the way a model picks its next word."
+    },
+    {
+      "slug": "bm25",
+      "title": "BM25 keyword scoring",
+      "track": "Search",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/bm25/",
+      "minutes": 6,
+      "summary": "See why the tenth repeat of a word adds almost nothing, then score four documents live."
+    },
+    {
+      "slug": "vectors",
+      "title": "Cosine, dot product, distance",
+      "track": "Embeddings",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/vectors/",
+      "minutes": 4,
+      "summary": "Move two arrows and watch three similarity scores disagree. Know which one your vector database uses."
+    },
+    {
+      "slug": "chunking",
+      "title": "Chunking for RAG",
+      "track": "RAG",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/chunking/",
+      "minutes": 5,
+      "summary": "Cut a policy document into chunks and see if the answer survives in one piece."
+    },
+    {
+      "slug": "tokens",
+      "title": "Tokens and cost",
+      "track": "LLMs",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/tokens/",
+      "minutes": 4,
+      "summary": "See text the way a model sees it, roughly, and work out what a feature costs per month."
+    },
+    {
+      "slug": "labs",
+      "title": "Data science labs",
+      "track": "Data science",
+      "tier": "free",
+      "url": "https://games.theintelliwise.com/labs/",
+      "minutes": 20,
+      "summary": "Nine interactive data science labs."
+    },
+    {
+      "slug": "rag-debug",
+      "title": "Spot the broken RAG plan",
+      "track": "RAG",
+      "tier": "pro",
+      "url": "https://games.theintelliwise.com/pro/rag-debug/",
+      "rounds": 8,
+      "free_rounds": 1,
+      "summary": "Each round shows a small retrieval setup that looks fine and is not. Find the bug before it ships."
+    },
+    {
+      "slug": "agent-patterns",
+      "title": "Pick the agent pattern",
+      "track": "Agents",
+      "tier": "pro",
+      "url": "https://games.theintelliwise.com/pro/agent-patterns/",
+      "rounds": 8,
+      "free_rounds": 1,
+      "summary": "Eight real tasks. For each, pick the simplest pattern that will work: one call, a chain, a router, parallel calls, orchestrator and workers, an evaluator loop, or a full agent."
+    },
+    {
+      "slug": "ranking-metrics",
+      "title": "Ranking metrics lab",
+      "track": "Search",
+      "tier": "pro",
+      "url": "https://games.theintelliwise.com/pro/ranking-metrics/",
+      "rounds": 8,
+      "free_rounds": 1,
+      "summary": "Precision, recall, MRR, average precision and nDCG, worked by hand and in a live calculator where you grade each result."
+    },
+    {
+      "slug": "rrf-fusion",
+      "title": "Hybrid search fusion board",
+      "track": "Search",
+      "tier": "pro",
+      "url": "https://games.theintelliwise.com/pro/rrf-fusion/",
+      "rounds": 8,
+      "free_rounds": 1,
+      "summary": "Merge keyword and vector results with Reciprocal Rank Fusion. Move documents around, change k, and see who wins."
+    },
+    {
+      "slug": "vector-index",
+      "title": "Vector index lab: flat, HNSW, IVF, PQ",
+      "track": "Search",
+      "tier": "pro",
+      "url": "https://games.theintelliwise.com/pro/vector-index/",
+      "rounds": 8,
+      "free_rounds": 1,
+      "summary": "Pick the right vector index for the job, and learn which knob trades speed for recall."
+    }
+  ]
+}
