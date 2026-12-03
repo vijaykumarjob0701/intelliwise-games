@@ -13,8 +13,9 @@
     if (b.querySelector("footer.foot")) return;
     var f = document.createElement("footer"); f.className = "foot";
     f.innerHTML = '<div class="wrap"><div><a href="https://theintelliwise.com/">The Intelliwise</a><a href="https://blogs.theintelliwise.com/">Blogs</a>' +
-      '<a href="https://ai-skills.theintelliwise.com/">AI Skills</a><a href="https://explorer.theintelliwise.com/">Explorer</a><a href="https://courses.theintelliwise.com/">Courses</a></div>' +
-      '<div>Made by Vijay Kumar, Dublin · learning toys, not production code</div></div>';
+      '<a href="https://ai-skills.theintelliwise.com/">AI Skills</a><a href="https://explorer.theintelliwise.com/">Explorer</a><a href="https://courses.theintelliwise.com/">Courses</a>' +
+      '<a href="https://tools.theintelliwise.com/">Tools</a></div>' +
+      '<div>Learning toys, not production code</div></div>';
     b.appendChild(f);
   }
 
