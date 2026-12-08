@@ -50,6 +50,6 @@
 <script>document.addEventListener("DOMContentLoaded",function(){IW.challenge(document.getElementById("quiz"),[{"q": "Why not simply average BM25 and cosine scores?", "code": null, "choices": [["They are on different scales, so one dominates", true], ["Averaging is too slow", false], ["Cosine can be negative so it breaks", false]], "why": "BM25 is unbounded, cosine sits in [-1, 1]. RRF uses only the ranks, so the scale problem disappears."}],{"slug": "rrf-fusion", "locked": {"title": "Hybrid search fusion board", "points": ["Fusion board: edit two ranked lists, tune k and weights", "8 scored rounds on when keyword or vector search wins", "Animated RRF and reranking walk-throughs"], "total": 8}});document.querySelectorAll(".sim-host").forEach(function(h){IW.mountSim(h,h.dataset.sim);});});</script>
 </main>
   <!-- Marginalia study panel (summary, mind map, quiz, chat): https://marginalia.theintelliwise.com -->
-  <script src="https://marginalia.theintelliwise.com/sdk/marginalia.js" defer></script>
+  <script src="https://marginalia.theintelliwise.com/sdk/marginalia.js" data-contact="on" defer></script>
 </body>
 </html>
